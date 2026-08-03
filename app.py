@@ -21,10 +21,11 @@ def create_ticket():
     requester = input("Requester: ")
     print("Ticket created successfully!")
 
+print("--------------------")
 print(f"Title: {title}")
 print(f"Priority: {priority}")
 print(f"requester: {requester}")
-
+print("--------------------")
 
 if __name__ == "__main__":
     main()
