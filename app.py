@@ -8,3 +8,24 @@ def main():
 if __name__ == "__main__":
     main()
 
+
+def main():
+    choice = input("Choose menu: ")
+    if choice == "1":
+        create_ticket()
+
+def create_ticket():
+    print("Create Ticket")
+    title = input("Ticket title: ")
+    priority = input("Priority: ")
+    requester = input("Requester: ")
+    print("Ticket created successfully!")
+
+print(f"Title: {title}")
+print(f"Priority: {priority}")
+print(f"requester: {requester}")
+
+
+if __name__ == "__main__":
+    main()
+
