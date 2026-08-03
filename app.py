@@ -19,13 +19,13 @@ def create_ticket():
     title = input("Ticket title: ")
     priority = input("Priority: ")
     requester = input("Requester: ")
+    print("--------------------")
+    print(f"Title: {title}")
+    print(f"Priority: {priority}")
+    print(f"Requester: {requester}")
+    print("--------------------")
     print("Ticket created successfully!")
 
-print("--------------------")
-print(f"Title: {title}")
-print(f"Priority: {priority}")
-print(f"Requester: {requester}")
-print("--------------------")
 
 if __name__ == "__main__":
     main()
