@@ -24,7 +24,7 @@ def create_ticket():
 print("--------------------")
 print(f"Title: {title}")
 print(f"Priority: {priority}")
-print(f"requester: {requester}")
+print(f"Requester: {requester}")
 print("--------------------")
 
 if __name__ == "__main__":
